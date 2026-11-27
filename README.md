@@ -17,11 +17,13 @@ Everything in **[square brackets]** in `index.html` is a placeholder:
 - **Writing and speaking:** real articles and talks with links, or remove the section
 - **Contact:** phone, email, chambers address and hours
 - **Numbers under the hero:** years in practice and matters handled are placeholders; use true figures or remove them
-- **Map:** change "Lagos" in the map link (near "Change Lagos to the chambers address") to the real address
+- **Map:** the map shows Port Harcourt; put the full chambers address in the map link (near the comment above it)
 - **WhatsApp number:** at the top of `script.js` (digits only, e.g. 2348031234567)
 
 ## Photos
-All other photos are free Unsplash images loaded straight from images.unsplash.com (credit is in the footer).
+- `nkem.jpg`: Nkem's portrait (NEJ Studios).
+- `img/ph-*.jpg`: Port Harcourt photos from Wikimedia Commons (CC BY-SA 4.0). Keep the footer credit if you keep them.
+- Everything else: free Unsplash images of African people, loaded straight from images.unsplash.com.
 Swap any of them by changing the `photo-…` address in `index.html`. Real photos of Nkem's chambers, events and
 team will always look better than stock.
 
