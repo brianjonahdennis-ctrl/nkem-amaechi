@@ -5,6 +5,9 @@ It needs no database, so it can be hosted for free on Netlify, Vercel, Cloudflar
 
 Preview it here with the `nkem-amaechi` launch config.
 
+**Live at https://brianjonahdennis-ctrl.github.io/nkem-amaechi/** (GitHub Pages, public repo
+brianjonahdennis-ctrl/nkem-amaechi). To update: commit inside this folder and `git push`; the site refreshes in a minute or two.
+
 ## Before it goes live, fill in
 Everything in **[square brackets]** in `index.html` is a placeholder:
 
